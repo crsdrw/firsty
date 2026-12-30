@@ -1,0 +1,24 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.2.21"
+activity = "1.11.0"
+compose-bom = "2025.11.01"
+junit = "4.13.2"
+spotless = "7.2.1"
+ktfmt = "0.59"
+detekt = "1.23.8"
+compose-rules = "0.4.28"
+
+[libraries]
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui" }
+junit = { module = "junit:junit", version.ref = "junit" }
+detekt-compose-rules = { module = "io.nlopez.compose.rules:detekt", version.ref = "compose-rules" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }

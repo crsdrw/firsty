@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Firsty</string>
+    <string name="touch_instructions">Two to ten players: each place and hold one finger to choose who goes first.</string>
+    <string name="round_idle">Ready</string>
+    <string name="round_need_players">Waiting for another player</string>
+    <string name="round_waiting">Keep holding for three seconds. Joining or leaving restarts the countdown.</string>
+    <string name="round_selected">You go first</string>
+</resources>
